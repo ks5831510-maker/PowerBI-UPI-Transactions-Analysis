@@ -20,11 +20,11 @@ An interactive **Power BI** dashboard analyzing **UPI transactions (Year 2024)**
 ## Dashboard Screenshots
 *(Note: Upload your `.png` screenshots to this repository and replace the filenames below with your exact screenshot names)*
 
-![Transaction by Month Line Chart](./YOUR-SCREENSHOT-1.png)
-![Transaction by Month Column Chart](./YOUR-SCREENSHOT-2.png)
-![Balance by Month Line Chart](./YOUR-SCREENSHOT-3.png)
-![Balance by Month Column Chart](./YOUR-SCREENSHOT-4.png)
-![Matrix Summary View](./YOUR-SCREENSHOT-5.png)
+![Transaction by Month Line Chart](Screenshot 2026-12-21 214338.png)
+![Transaction by Month Column Chart](Screenshot 2026-12-21 214319.png)
+![Balance by Month Line Chart](Screenshot 2026-12-21 214349.png)
+![Balance by Month Column Chart](Screenshot 2026-12-21 214403.png)
+![Matrix Summary View](Screenshot 2026-12-21 214420.png)
 
 ## Files Included
 - `UPI_Transactions_Analysis.pbix` – Main Power BI report file
